@@ -9,6 +9,26 @@ export const projects = [
     id: 1,
   },
   {
+    title: 'Pocket RAG',
+    description:
+      'RAG system for Markdown documents with hybrid search, source-based answers, incremental indexing, and an MCP server for AI assistants.',
+    image: '/images/pocket-rag.png',
+    tags: ['Python', 'FastAPI', 'LangChain', 'FAISS', 'MCP', 'Docker'],
+    source: 'https://github.com/jarodsim/pocket-rag',
+    visit: '#',
+    id: 5,
+  },
+  {
+    title: 'Hermes Companion',
+    description:
+      'Native KDE Plasma 6 widget for Hermes Agent, with real-time chat, task monitoring, desktop notifications, and KRunner integration.',
+    image: '/images/hermes-companion.png',
+    tags: ['Python', 'QML', 'KDE Plasma 6', 'D-Bus'],
+    source: 'https://github.com/jarodsim/hermes-companion',
+    visit: '#',
+    id: 6,
+  },
+  {
     title: 'Recursofy',
     description:
       'SaaS platform for managing corporate and university resources, with a Node.js, Prisma, and PostgreSQL backend.',

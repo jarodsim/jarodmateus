@@ -40,6 +40,12 @@ const en = {
             4: {
                 description: 'Self-hosted experimentation environment. Managing personal servers with Node.js, network automation, and traffic management.',
             },
+            5: {
+                description: 'RAG system for Markdown documents with hybrid search, source-based answers, incremental indexing, and an MCP server for AI assistants.',
+            },
+            6: {
+                description: 'Native KDE Plasma 6 widget for Hermes Agent, with real-time chat, task monitoring, desktop notifications, and KRunner integration.',
+            },
         },
     },
 

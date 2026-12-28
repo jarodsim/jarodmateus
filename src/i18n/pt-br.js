@@ -40,6 +40,12 @@ const ptBR = {
             4: {
                 description: 'Ambiente de experimentação self-hosted. Gerenciamento de servidores pessoais com Node.js, automação de rede e gerenciamento de tráfego.',
             },
+            5: {
+                description: 'Sistema RAG para documentos Markdown com busca híbrida, respostas baseadas em fontes, indexação incremental e servidor MCP para assistentes de IA.',
+            },
+            6: {
+                description: 'Widget nativo do KDE Plasma 6 para o Hermes Agent, com chat em tempo real, monitoramento de tarefas, notificações e integração com o KRunner.',
+            },
         },
     },
 
